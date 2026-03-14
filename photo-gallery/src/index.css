@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --accent: #aa3bff;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  color: var(--text);
+  background: var(--bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+}
+
+/* THE FIX: Remove display: flex and fixed width */
+#root {
+  width: 100%;
+  max-width: 1400px; /* Increased to allow 4 columns comfortably */
+  margin: 0 auto;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 56px;
+  text-align: center;
+  color: var(--text-h);
+  margin: 40px 0;
+}
+
+/* Helper class to ensure images don't overflow */
+img {
+  max-width: 100%;
+  display: block;
+}
